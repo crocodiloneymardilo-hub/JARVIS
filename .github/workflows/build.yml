@@ -8,8 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-              - name: Descompactar
-        run: unzip -o jarvis.zip && ls -la
+       - name: Descompactar
+         run: unzip -o jarvis.zip && ls -la
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
